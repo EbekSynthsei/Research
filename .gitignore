@@ -46,7 +46,9 @@ ExportedObj/
 *.mdb
 *.opendb
 *.VC.db
-
+*.serena
+*.claude
+*.agents
 # Unity3D generated meta files
 *.pidb.meta
 *.pdb.meta

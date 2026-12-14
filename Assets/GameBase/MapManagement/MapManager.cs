@@ -12,13 +12,13 @@ namespace LaniakeaCode.MapManagement
     {
         [Header("Tilemap References")]
         [SerializeField]
-        private Tilemap groundTilemap;
+        protected Tilemap groundTilemap;
         
         [SerializeField]
-        private Tilemap decorationTilemap;
+        protected Tilemap decorationTilemap;
         
         [SerializeField]
-        private Tilemap foregroundTilemap;
+        protected Tilemap foregroundTilemap;
 
         [Header("Map Settings")]
         [SerializeField]

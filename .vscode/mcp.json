@@ -2,15 +2,21 @@
   "servers": {
     "unity-mcp": {
       "command": "C:\\Users\\emanu\\.unity/relay\\relay_win.exe",
-      "args": ["--mcp"]
+      "args": [
+        "--mcp"
+      ]
     },
     "blender": {
       "command": "uvx",
-      "args": ["blender-mcp"]
+      "args": [
+        "blender-mcp"
+      ]
     },
     "duckduckgo": {
       "command": "uvx",
-      "args": ["duckduckgo-mcp-server"]
+      "args": [
+        "duckduckgo-mcp-server"
+      ]
     },
     "pixel-mcp": {
       "command": "D:\\Dati Utente\\Documents\\GitHub\\pixel-mcp\\bin\\pixel-mcp.exe"
@@ -21,16 +27,47 @@
         "--directory",
         "D:\\Dati Utente\\Documents\\GitHub\\aseprite-mcp",
         "run",
-        "-m", "aseprite_mcp"
+        "-m",
+        "aseprite_mcp"
       ]
     },
     "context7": {
       "command": "npx",
-      "args": ["-y", "@upstash/context7-mcp"]
+      "args": [
+        "-y",
+        "@upstash/context7-mcp"
+      ]
     },
     "memory": {
       "command": "npx",
-      "args": ["-y", "@modelcontextprotocol/server-memory"]
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-memory"
+      ]
+    },
+    "penpot": {
+      "type": "http",
+      "url": "http://localhost:9001/mcp/stream?userToken=eyJhbGciOiJBMjU2S1ciLCJlbmMiOiJBMjU2R0NNIn0.MtbVk0Iklb39B8vYBvb7MKEGCnmT7ax0TJqRMTgmrUNi5CWkuqvB5A.Lm5crBynHZJNNxbF.NLAROwxc2zDIhdWajunT8JX_0x3Y506NHOQfMl5WK6tAfP4_d7pZOojyh6wK908CWMx2BhnS9NPSljXvZfwnKzug8DvCvQFBaWf5aEl6MpwNWZB92Hj9ETaznNMKXSMeU0D-L2AwFgflRrciAhKaknuV22XsIexq9G9hcXJk9pKq4vnqWUvgrkze3Vsu-cr2l7o1AYSuRMsU.fqtepFpxUaS_ynzXMnpxMw"
+    },
+    "penpot-local-fallback": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "http://localhost:4401/mcp",
+        "--allow-http"
+      ]
+    },
+    "serena": {
+      "type": "stdio",
+      "command": "serena",
+      "args": [
+        "start-mcp-server",
+        "--context",
+        "vscode",
+        "--project",
+        "${workspaceFolder}"
+      ]
     }
   }
 }
