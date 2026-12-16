@@ -27,6 +27,7 @@ public class O_AttackState : AbilityState
             return;
         }
 
+        weapon.InitializeWeapon(this);
         weapon.EnterWeapon();
     }
 
@@ -53,7 +54,6 @@ public class O_AttackState : AbilityState
     public void SetWeapon(Weapon _weapon)
     {
         weapon = _weapon;
-        weapon.InitializeWeapon(this);
     }
 
     public void SetPlayerVelocity(float velocity)
